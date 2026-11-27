@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ITDA Paderu | Vanthala Rajlaxmi</title>
+  <meta name="description" content="ITDA Paderu is a live district information portal with an Ollama-powered AI chatbot.">
+  <meta name="author" content="Vanthala Rajlaxmi">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#7c1e3a">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,640;0,9..144,700;1,9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try {
+      var t = localStorage.getItem('theme');
+      if (!t && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html#home" class="brand" aria-label="Vanthala Rajlaxmi, home">
+        <span class="brand-mark">VR</span>
+        <span class="brand-name">Rajlaxmi</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#projects" aria-current="page">Projects</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#achievements">Highlights</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm hire-btn" href="index.html#contact">Let’s talk</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="case">
+    <div class="container">
+      <div class="case-intro">
+        <div class="case-copy reveal">
+          <p class="kicker"><a href="index.html#projects">Projects</a> <span>02</span></p>
+          <h1>ITDA Paderu</h1>
+          <p class="case-lead">A responsive district information website with static pages and an Ollama-powered chatbot, so people can look up local services from one place.</p>
+          <p><span class="live-tag"><i></i>Live</span></p>
+          <div class="case-actions">
+            <a class="btn btn-primary" href="https://vocal-dolphin-6309ad.netlify.app/index.html" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-ghost" href="https://github.com/VANTHALARAJLAXMI/itda_paderu_week2" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-link" href="index.html#projects">← All projects</a>
+          </div>
+        </div>
+        <div class="card reveal" style="--d:.08s; padding:0; overflow:hidden;">
+          <div class="shot">
+            <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>vocal-dolphin-6309ad.netlify.app</span></div>
+            <img src="assets/projects/itda-paderu.png" alt="Screenshot of the ITDA Paderu AI Information Portal" width="1200" height="750">
+          </div>
+        </div>
+      </div>
+
+      <section class="card case-block reveal" aria-labelledby="overview-title">
+        <p class="kicker"><span>Overview</span></p>
+        <h2 id="overview-title">District information in one portal</h2>
+        <p>The portal organizes administrative information, public utilities, helplines, educational resources and district services. Visitors can browse the pages or ask the chatbot for help finding what they need.</p>
+      </section>
+
+      <section class="card case-block reveal" aria-labelledby="features-title">
+        <p class="kicker"><span>Key features</span></p>
+        <h2 id="features-title">What the live site includes</h2>
+        <ul class="ticks">
+          <li>Multiple static pages for district information</li>
+          <li>Public utilities, helplines and educational resources</li>
+          <li>A responsive layout for phones and larger screens</li>
+          <li>An AI chatbot powered by the Ollama API</li>
+        </ul>
+      </section>
+
+      <section class="case-block reveal" aria-labelledby="stack-title">
+        <p class="kicker"><span>Technology</span></p>
+        <h2 id="stack-title">Stack used in this project</h2>
+        <article class="card">
+          <ul class="chips">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Ollama API</li>
+          </ul>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <p>© <span id="year">2026</span> Vanthala Rajlaxmi · Full-Stack MERN Developer</p>
+      <a href="index.html#home" class="to-top">Back to portfolio ↑</a>
+    </div>
+  </footer>
+  <script src="js/case.js" defer></script>
+</body>
+</html>

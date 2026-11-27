@@ -5,13 +5,14 @@
    ===================================================== */
 const CONFIG = {
   social: {
-    github: "https://github.com/",
+    github: "https://github.com/VANTHALARAJLAXMI",
     linkedin: ""   // e.g. "https://www.linkedin.com/in/your-id"
   },
   repos: {
     northline: "", // GitHub repo URL for Northline
     itda: "",      // GitHub repo URL for ITDA Paderu portal
-    aiquest: ""    // GitHub repo URL for AI Quest
+    aiquest: "",   // GitHub repo URL for AI Quest
+    aarogya: "https://github.com/VANTHALARAJLAXMI/Aarogya-Drishti"
   },
   // Optional: paste a Formspree / Netlify / any form endpoint URL here.
   // If empty, the form opens the visitor's email app addressed to you.
@@ -213,7 +214,7 @@ const CONFIG = {
     var url = URL.createObjectURL(blob);
     var a = document.createElement("a");
     a.href = url;
-    a.download = "Vanthala_Rajlaxmi_Resume.pdf";
+    a.download = "Raji_Resume_with_Aarogya_Drishti.pdf";
     document.body.appendChild(a);
     a.click();
     a.remove();

@@ -10,7 +10,7 @@
   for = "/assets/docs/*.pdf"
   [headers.values]
     Content-Type = "application/pdf"
-    Content-Disposition = "attachment; filename=\"Vanthala_Rajlaxmi_Resume.pdf\""
+    Content-Disposition = "attachment; filename=\"Raji_Resume_with_Aarogya_Drishti.pdf\""
     Cache-Control = "public, max-age=3600"
 
 [[headers]]
