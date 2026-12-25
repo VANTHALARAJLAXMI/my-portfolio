@@ -17,7 +17,7 @@ Double-click `index.html`, or run `python3 -m http.server 8000` and open http://
    (about 1200×750). Until then, a styled preview card is shown automatically.
 3. **Contact form** – by default it opens the visitor's email app addressed to you.
    For real submissions, create a free form at formspree.io and paste its URL into `CONFIG.formEndpoint`.
-4. **Resume** – the download button uses `assets/docs/Vanthala_Rajlaxmi_Resume (3).pdf`.
+4. **Resume** – the download button uses `assets/docs/Vanthala_Rajlaxmi_Resume_QR.pdf`.
 5. After deploying, add your site URL to `<link rel="canonical">` and the Open Graph tags for best SEO and sharing previews.
 
 ## Deploy
