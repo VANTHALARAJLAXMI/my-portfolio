@@ -207,48 +207,6 @@ const CONFIG = {
   tickClock();
   setInterval(tickClock, 1000);
 
-  /* ---------- Resume download ----------
-     Opening index.html as a file (file://) cannot fetch the PDF, and a normal
-     link changes the address bar to the PDF path. Save a copy instead. */
-  function saveResume(blob) {
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement("a");
-    a.href = url;
-    a.download = "Raji_Resume_with_Aarogya_Drishti.pdf";
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-  }
-  function resumeFromEmbedded() {
-    var b64 = window.RESUME_PDF_BASE64;
-    if (!b64) return null;
-    var bin = atob(b64);
-    var bytes = new Uint8Array(bin.length);
-    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    return new Blob([bytes], { type: "application/pdf" });
-  }
-  var resumeLink = $("#resume-download");
-  if (resumeLink) {
-    resumeLink.addEventListener("click", function (e) {
-      e.preventDefault();
-      if (location.protocol === "file:") {
-        var localCopy = resumeFromEmbedded();
-        if (localCopy) saveResume(localCopy);
-        return;
-      }
-      fetch(resumeLink.getAttribute("href")).then(function (r) {
-        if (!r.ok) throw new Error("missing");
-        return r.blob();
-      }).then(function (blob) {
-        saveResume(new Blob([blob], { type: "application/pdf" }));
-      }).catch(function () {
-        var embedded = resumeFromEmbedded();
-        if (embedded) saveResume(embedded);
-      });
-    });
-  }
-
   /* ---------- Misc ---------- */
   var y = $("#year"); if (y) y.textContent = new Date().getFullYear();
 })();
